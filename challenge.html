@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Agent Portal</title>
+
+<style>
+body{
+    font-family: Arial, sans-serif;
+    text-align:center;
+    margin-top:100px;
+    background:#f5f5f5;
+}
+</style>
+
+</head>
+
+<body>
+
+<h2>Secure Agent Portal</h2>
+
+<p>Access to the next location requires authentication.</p>
+<p><b>Hint:</b> The browser might already be storing something useful.</p>
+
+
+
+<div id="result"></div>
+
+<script>
+
+// hidden token stored in browser
+localStorage.setItem(
+"auth_token",
+"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhZ2VudCI6InRydWUiLCJuZXh0X2xvY2F0aW9uIjoiU3dpbW1pbmcgUG9vbCJ9.signature"
+);
+
+
+
+</script>
+
+</body>
+</html>
